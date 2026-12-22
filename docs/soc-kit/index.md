@@ -132,6 +132,12 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-22 | Command and Control Beaconing | [Word (.docx)](../downloads/soc-kit/pb/PB-22-command-and-control-beaconing.docx) |
 | PB-23 | DNS Tunnelling | [Word (.docx)](../downloads/soc-kit/pb/PB-23-dns-tunnelling.docx) |
 | PB-24 | Living off the Land and Suspicious Scripts | [Word (.docx)](../downloads/soc-kit/pb/PB-24-living-off-the-land-and-suspicious-scripts.docx) |
+| PB-25 | Log Clearing and Defence Evasion | [Word (.docx)](../downloads/soc-kit/pb/PB-25-log-clearing-and-defence-evasion.docx) |
+| PB-26 | Rogue Admin and Unauthorised Account | [Word (.docx)](../downloads/soc-kit/pb/PB-26-rogue-admin-and-unauthorised-account.docx) |
+| PB-27 | Unauthorised Scanning and Reconnaissance | [Word (.docx)](../downloads/soc-kit/pb/PB-27-unauthorised-scanning-and-reconnaissance.docx) |
+| PB-28 | Lost or Stolen Device | [Word (.docx)](../downloads/soc-kit/pb/PB-28-lost-or-stolen-device.docx) |
+| PB-29 | USB and Removable Media | [Word (.docx)](../downloads/soc-kit/pb/PB-29-usb-and-removable-media.docx) |
+| PB-30 | Supply Chain Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-30-supply-chain-compromise.docx) |
 
 ## Forms, Reports and Records
 

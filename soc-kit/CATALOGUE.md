@@ -122,12 +122,12 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-22 | Command and Control (C2) Beaconing | Done |
 | PB-23 | DNS Tunnelling | Done |
 | PB-24 | Living off the Land and Suspicious Scripts | Done |
-| PB-25 | Log Clearing and Defence Evasion | |
-| PB-26 | Rogue Admin and Unauthorised Account | |
-| PB-27 | Unauthorised Scanning and Reconnaissance | |
-| PB-28 | Lost or Stolen Device | |
-| PB-29 | USB and Removable Media | |
-| PB-30 | Supply Chain Compromise | |
+| PB-25 | Log Clearing and Defence Evasion | Done |
+| PB-26 | Rogue Admin and Unauthorised Account | Done |
+| PB-27 | Unauthorised Scanning and Reconnaissance | Done |
+| PB-28 | Lost or Stolen Device | Done |
+| PB-29 | USB and Removable Media | Done |
+| PB-30 | Supply Chain Compromise | Done |
 | PB-31 | Secrets Leaked in Code Repositories | |
 | PB-32 | API Abuse | |
 | PB-33 | Container and Kubernetes Compromise | |
