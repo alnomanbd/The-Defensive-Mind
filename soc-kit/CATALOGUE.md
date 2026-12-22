@@ -84,15 +84,15 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-53 | Detection as Code Pipeline (Git, CI tests, deployment) | Modern and AI SOC | Done |
 | SOP-54 | Risk-Based Alerting | Modern and AI SOC | Done |
 | SOP-55 | Identity Threat Detection and Response (ITDR) | Modern and AI SOC | Done |
-| SOP-56 | Cloud Detection and Response (CDR) and CNAPP Alerts | Modern and AI SOC | |
-| SOP-57 | SaaS Security Monitoring (SSPM, OAuth apps) | Modern and AI SOC | |
-| SOP-58 | Deception, Honeytokens and Canaries | Modern and AI SOC | |
-| SOP-59 | Breach and Attack Simulation (BAS) Programme | Modern and AI SOC | |
-| SOP-60 | Continuous Threat Exposure Management (CTEM) | Modern and AI SOC | |
-| SOP-61 | Security Data Pipeline and Log Cost Management (OCSF, data lake) | Modern and AI SOC | |
-| SOP-62 | Monitoring AI and LLM Applications | Modern and AI SOC | |
-| SOP-63 | OT and IoT Security Monitoring | Modern and AI SOC | |
-| SOP-64 | Working with an MDR or Co-Managed SOC Provider | Modern and AI SOC | |
+| SOP-56 | Cloud Detection and Response (CDR) and CNAPP Alerts | Modern and AI SOC | Done |
+| SOP-57 | SaaS Security Monitoring (SSPM, OAuth apps) | Modern and AI SOC | Done |
+| SOP-58 | Deception, Honeytokens and Canaries | Modern and AI SOC | Done |
+| SOP-59 | Breach and Attack Simulation (BAS) Programme | Modern and AI SOC | Done |
+| SOP-60 | Continuous Threat Exposure Management (CTEM) | Modern and AI SOC | Done |
+| SOP-61 | Security Data Pipeline and Log Cost Management (OCSF, data lake) | Modern and AI SOC | Done |
+| SOP-62 | Monitoring AI and LLM Applications | Modern and AI SOC | Done |
+| SOP-63 | OT and IoT Security Monitoring | Modern and AI SOC | Done |
+| SOP-64 | Working with an MDR or Co-Managed SOC Provider | Modern and AI SOC | Done |
 
 ## PB: Incident Response Playbooks (what to do when a specific attack happens)
 

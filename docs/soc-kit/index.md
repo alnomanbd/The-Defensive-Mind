@@ -91,6 +91,15 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-53 | Detection as Code Pipeline | [Word (.docx)](../downloads/soc-kit/sop/SOP-53-detection-as-code-pipeline.docx) |
 | SOP-54 | Risk-Based Alerting | [Word (.docx)](../downloads/soc-kit/sop/SOP-54-risk-based-alerting.docx) |
 | SOP-55 | Identity Threat Detection and Response | [Word (.docx)](../downloads/soc-kit/sop/SOP-55-identity-threat-detection-and-response.docx) |
+| SOP-56 | Cloud Detection and Response and CNAPP Alerts | [Word (.docx)](../downloads/soc-kit/sop/SOP-56-cloud-detection-and-response-and-cnapp.docx) |
+| SOP-57 | SaaS Security Monitoring | [Word (.docx)](../downloads/soc-kit/sop/SOP-57-saas-security-monitoring.docx) |
+| SOP-58 | Deception, Honeytokens and Canaries | [Word (.docx)](../downloads/soc-kit/sop/SOP-58-deception-honeytokens-and-canaries.docx) |
+| SOP-59 | Breach and Attack Simulation Programme | [Word (.docx)](../downloads/soc-kit/sop/SOP-59-breach-and-attack-simulation.docx) |
+| SOP-60 | Continuous Threat Exposure Management | [Word (.docx)](../downloads/soc-kit/sop/SOP-60-continuous-threat-exposure-management.docx) |
+| SOP-61 | Security Data Pipeline and Log Cost Management | [Word (.docx)](../downloads/soc-kit/sop/SOP-61-security-data-pipeline-and-log-cost-management.docx) |
+| SOP-62 | Monitoring AI and LLM Applications | [Word (.docx)](../downloads/soc-kit/sop/SOP-62-monitoring-ai-and-llm-applications.docx) |
+| SOP-63 | OT and IoT Security Monitoring | [Word (.docx)](../downloads/soc-kit/sop/SOP-63-ot-and-iot-security-monitoring.docx) |
+| SOP-64 | Working with an MDR or Co-Managed SOC Provider | [Word (.docx)](../downloads/soc-kit/sop/SOP-64-working-with-an-mdr-or-co-managed-soc-provider.docx) |
 | SOP-65 | DFIR Toolkit and Forensic Distributions | [Word (.docx)](../downloads/soc-kit/sop/SOP-65-dfir-toolkit-and-forensic-distributions.docx) |
 | SOP-66 | Windows Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-66-windows-host-compromise-investigation.docx) |
 | SOP-67 | Linux Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-67-linux-host-compromise-investigation.docx) |
