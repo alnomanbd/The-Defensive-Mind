@@ -138,6 +138,12 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-28 | Lost or Stolen Device | [Word (.docx)](../downloads/soc-kit/pb/PB-28-lost-or-stolen-device.docx) |
 | PB-29 | USB and Removable Media | [Word (.docx)](../downloads/soc-kit/pb/PB-29-usb-and-removable-media.docx) |
 | PB-30 | Supply Chain Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-30-supply-chain-compromise.docx) |
+| PB-31 | Secrets Leaked in Code Repositories | [Word (.docx)](../downloads/soc-kit/pb/PB-31-secrets-leaked-in-code-repositories.docx) |
+| PB-32 | API Abuse | [Word (.docx)](../downloads/soc-kit/pb/PB-32-api-abuse.docx) |
+| PB-33 | Container and Kubernetes Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-33-container-and-kubernetes-compromise.docx) |
+| PB-34 | AI and LLM Abuse | [Word (.docx)](../downloads/soc-kit/pb/PB-34-ai-and-llm-abuse.docx) |
+| PB-35 | SIM Swap | [Word (.docx)](../downloads/soc-kit/pb/PB-35-sim-swap.docx) |
+| PB-36 | Wiper and Destructive Attack | [Word (.docx)](../downloads/soc-kit/pb/PB-36-wiper-and-destructive-attack.docx) |
 
 ## Forms, Reports and Records
 

@@ -128,12 +128,12 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-28 | Lost or Stolen Device | Done |
 | PB-29 | USB and Removable Media | Done |
 | PB-30 | Supply Chain Compromise | Done |
-| PB-31 | Secrets Leaked in Code Repositories | |
-| PB-32 | API Abuse | |
-| PB-33 | Container and Kubernetes Compromise | |
-| PB-34 | AI and LLM Abuse (prompt injection, data leakage) | |
-| PB-35 | SIM Swap | |
-| PB-36 | Wiper and Destructive Attack | |
+| PB-31 | Secrets Leaked in Code Repositories | Done |
+| PB-32 | API Abuse | Done |
+| PB-33 | Container and Kubernetes Compromise | Done |
+| PB-34 | AI and LLM Abuse (prompt injection, data leakage) | Done |
+| PB-35 | SIM Swap | Done |
+| PB-36 | Wiper and Destructive Attack | Done |
 | PB-37 | Rootkit and Bootkit | |
 | PB-38 | Rogue Wi-Fi and Network Device | |
 | PB-39 | Third-Party and Vendor Breach | |
