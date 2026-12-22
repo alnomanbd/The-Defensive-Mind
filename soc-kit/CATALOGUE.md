@@ -134,12 +134,12 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-34 | AI and LLM Abuse (prompt injection, data leakage) | Done |
 | PB-35 | SIM Swap | Done |
 | PB-36 | Wiper and Destructive Attack | Done |
-| PB-37 | Rootkit and Bootkit | |
-| PB-38 | Rogue Wi-Fi and Network Device | |
-| PB-39 | Third-Party and Vendor Breach | |
-| PB-40 | Website Defacement | |
-| PB-41 | Deepfake Voice or Video Fraud | |
-| PB-42 | OAuth Consent Phishing and Token Theft | |
+| PB-37 | Rootkit and Bootkit | Done |
+| PB-38 | Rogue Wi-Fi and Network Device | Done |
+| PB-39 | Third-Party and Vendor Breach | Done |
+| PB-40 | Website Defacement | Done |
+| PB-41 | Deepfake Voice or Video Fraud | Done |
+| PB-42 | OAuth Consent Phishing and Token Theft | Done |
 | PB-43 | SaaS Application Compromise | |
 | PB-44 | AI Agent or Automation Compromise | |
 | PB-45 | Honeytoken or Canary Triggered | |

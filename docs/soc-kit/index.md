@@ -144,6 +144,12 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-34 | AI and LLM Abuse | [Word (.docx)](../downloads/soc-kit/pb/PB-34-ai-and-llm-abuse.docx) |
 | PB-35 | SIM Swap | [Word (.docx)](../downloads/soc-kit/pb/PB-35-sim-swap.docx) |
 | PB-36 | Wiper and Destructive Attack | [Word (.docx)](../downloads/soc-kit/pb/PB-36-wiper-and-destructive-attack.docx) |
+| PB-37 | Rootkit and Bootkit | [Word (.docx)](../downloads/soc-kit/pb/PB-37-rootkit-and-bootkit.docx) |
+| PB-38 | Rogue Wi-Fi and Network Device | [Word (.docx)](../downloads/soc-kit/pb/PB-38-rogue-wifi-and-network-device.docx) |
+| PB-39 | Third-Party and Vendor Breach | [Word (.docx)](../downloads/soc-kit/pb/PB-39-third-party-and-vendor-breach.docx) |
+| PB-40 | Website Defacement | [Word (.docx)](../downloads/soc-kit/pb/PB-40-website-defacement.docx) |
+| PB-41 | Deepfake Voice or Video Fraud | [Word (.docx)](../downloads/soc-kit/pb/PB-41-deepfake-voice-or-video-fraud.docx) |
+| PB-42 | OAuth Consent Phishing and Token Theft | [Word (.docx)](../downloads/soc-kit/pb/PB-42-oauth-consent-phishing-and-token-theft.docx) |
 
 ## Forms, Reports and Records
 
