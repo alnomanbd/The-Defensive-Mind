@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.13.0], 2026-12-23
+
+- SOC Document Kit: DFIR and threat-intel templates added (TPL-12 to TPL-18): evidence chain of custody, forensic acquisition record, malware analysis report, threat hunt record, hunt hypothesis request, threat intelligence flash advisory, and threat landscape report (109 kit documents in total)
+
 ## [1.12.0], 2026-12-23
 
 - SOC Document Kit: modern and AI SOPs completed (SOP-56 to SOP-64): CDR and CNAPP, SaaS security monitoring, deception and honeytokens, breach and attack simulation, continuous threat exposure management, security data pipeline and log cost, monitoring AI and LLM applications, OT and IoT monitoring, and working with an MDR provider. All 64 SOPs (SOP-01 to SOP-64) are now complete (102 kit documents in total)

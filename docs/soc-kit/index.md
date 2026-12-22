@@ -136,6 +136,13 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | TPL-09 | Incident Timeline and Decision Log | [Word (.docx)](../downloads/soc-kit/tpl/TPL-09-incident-timeline-and-decision-log.docx) |
 | TPL-10 | Post-Incident Review | [Word (.docx)](../downloads/soc-kit/tpl/TPL-10-post-incident-review.docx) |
 | TPL-11 | Situation Report (sitrep) for Stakeholders | [Word (.docx)](../downloads/soc-kit/tpl/TPL-11-situation-report.docx) |
+| TPL-12 | Evidence Chain of Custody Form | [Word (.docx)](../downloads/soc-kit/tpl/TPL-12-evidence-chain-of-custody-form.docx) |
+| TPL-13 | Forensic Acquisition Record | [Word (.docx)](../downloads/soc-kit/tpl/TPL-13-forensic-acquisition-record.docx) |
+| TPL-14 | Malware Analysis Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-14-malware-analysis-report.docx) |
+| TPL-15 | Threat Hunt Record | [Word (.docx)](../downloads/soc-kit/tpl/TPL-15-threat-hunt-record.docx) |
+| TPL-16 | Hunt Hypothesis Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-16-hunt-hypothesis-request.docx) |
+| TPL-17 | Threat Intelligence Flash Advisory | [Word (.docx)](../downloads/soc-kit/tpl/TPL-17-threat-intelligence-flash-advisory.docx) |
+| TPL-18 | Threat Landscape Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-18-threat-landscape-report.docx) |
 | TPL-31 | DFIR Investigation Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-31-dfir-investigation-report.docx) |
 
 ## Related pages

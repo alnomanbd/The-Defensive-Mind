@@ -160,13 +160,13 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | TPL-09 | Incident Timeline and Decision Log | Per incident | Done |
 | TPL-10 | Post-Incident Review | Per incident | Done |
 | TPL-11 | Situation Report (sitrep) for Stakeholders | During major incidents | Done |
-| TPL-12 | Evidence Chain of Custody Form | Per evidence item | |
-| TPL-13 | Forensic Acquisition Record | Per acquisition | |
-| TPL-14 | Malware Analysis Report | Per sample | |
-| TPL-15 | Threat Hunt Record | Per hunt | |
-| TPL-16 | Hunt Hypothesis Request | As needed | |
-| TPL-17 | Threat Intelligence Flash Advisory | As needed | |
-| TPL-18 | Threat Landscape Report | Quarterly | |
+| TPL-12 | Evidence Chain of Custody Form | Per evidence item | Done |
+| TPL-13 | Forensic Acquisition Record | Per acquisition | Done |
+| TPL-14 | Malware Analysis Report | Per sample | Done |
+| TPL-15 | Threat Hunt Record | Per hunt | Done |
+| TPL-16 | Hunt Hypothesis Request | As needed | Done |
+| TPL-17 | Threat Intelligence Flash Advisory | As needed | Done |
+| TPL-18 | Threat Landscape Report | Quarterly | Done |
 | TPL-19 | IOC Submission | As needed | |
 | TPL-20 | Vulnerability Advisory | As needed | |
 | TPL-21 | Detection Rule Request | As needed | |
