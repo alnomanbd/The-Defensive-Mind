@@ -61,11 +61,11 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-33 | Threat Advisory and Flash Reports | Threat intelligence | Done |
 | SOP-34 | Dark Web and Brand Monitoring | Threat intelligence | Done |
 | SOP-35 | Threat Hunt Execution | Threat hunting | Done |
-| SOP-36 | Evidence Collection and Chain of Custody | DFIR | |
-| SOP-37 | Live Response and Triage Collection | DFIR | |
-| SOP-38 | Memory Acquisition | DFIR | |
-| SOP-39 | Disk Imaging | DFIR | |
-| SOP-40 | Malware Sample Handling and Sandbox Analysis | DFIR | |
+| SOP-36 | Evidence Collection and Chain of Custody | DFIR | Done |
+| SOP-37 | Live Response and Triage Collection | DFIR | Done |
+| SOP-38 | Memory Acquisition | DFIR | Done |
+| SOP-39 | Disk Imaging | DFIR | Done |
+| SOP-40 | Malware Sample Handling and Sandbox Analysis | DFIR | Done |
 | SOP-41 | Log Preservation and Legal Hold | DFIR | |
 | SOP-42 | Major Incident and War Room | Incident management | |
 | SOP-43 | Incident Communication and Stakeholder Updates | Incident management | |

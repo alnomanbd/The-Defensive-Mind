@@ -71,6 +71,11 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-33 | Threat Advisory and Flash Reports | [Word (.docx)](../downloads/soc-kit/sop/SOP-33-threat-advisory-and-flash-reports.docx) |
 | SOP-34 | Dark Web and Brand Monitoring | [Word (.docx)](../downloads/soc-kit/sop/SOP-34-dark-web-and-brand-monitoring.docx) |
 | SOP-35 | Threat Hunt Execution | [Word (.docx)](../downloads/soc-kit/sop/SOP-35-threat-hunt-execution.docx) |
+| SOP-36 | Evidence Collection and Chain of Custody | [Word (.docx)](../downloads/soc-kit/sop/SOP-36-evidence-collection-and-chain-of-custody.docx) |
+| SOP-37 | Live Response and Triage Collection | [Word (.docx)](../downloads/soc-kit/sop/SOP-37-live-response-and-triage-collection.docx) |
+| SOP-38 | Memory Acquisition | [Word (.docx)](../downloads/soc-kit/sop/SOP-38-memory-acquisition.docx) |
+| SOP-39 | Disk Imaging | [Word (.docx)](../downloads/soc-kit/sop/SOP-39-disk-imaging.docx) |
+| SOP-40 | Malware Sample Handling and Sandbox Analysis | [Word (.docx)](../downloads/soc-kit/sop/SOP-40-malware-sample-handling-and-sandbox-analysis.docx) |
 
 ## Incident Response Playbooks
 

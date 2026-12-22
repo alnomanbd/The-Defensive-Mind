@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.7.0], 2026-12-22
+
+- SOC Document Kit: DFIR SOPs added (SOP-36 to SOP-40): evidence collection and chain of custody, live response and triage collection, memory acquisition, disk imaging, and malware sample handling and sandbox analysis (74 kit documents in total)
+
 ## [1.6.0], 2026-12-22
 
 - SOC Document Kit: threat intelligence and hunting SOPs added (SOP-31 to SOP-35): TI feed management, IOC lifecycle, threat advisory and flash reports, dark web and brand monitoring, and threat hunt execution (69 kit documents in total)
