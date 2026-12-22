@@ -66,15 +66,15 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-38 | Memory Acquisition | DFIR | Done |
 | SOP-39 | Disk Imaging | DFIR | Done |
 | SOP-40 | Malware Sample Handling and Sandbox Analysis | DFIR | Done |
-| SOP-41 | Log Preservation and Legal Hold | DFIR | |
+| SOP-41 | Log Preservation and Legal Hold | DFIR | Done |
 | SOP-65 | DFIR Toolkit and Forensic Distributions | DFIR | Done |
 | SOP-66 | Windows Host Compromise Investigation | DFIR | Done |
 | SOP-67 | Linux Host Compromise Investigation | DFIR | Done |
-| SOP-42 | Major Incident and War Room | Incident management | |
-| SOP-43 | Incident Communication and Stakeholder Updates | Incident management | |
-| SOP-44 | Post-Incident Review | Incident management | |
-| SOP-45 | Tabletop Exercise | Incident management | |
-| SOP-46 | Purple Team Exercise | Incident management | |
+| SOP-42 | Major Incident and War Room | Incident management | Done |
+| SOP-43 | Incident Communication and Stakeholder Updates | Incident management | Done |
+| SOP-44 | Post-Incident Review | Incident management | Done |
+| SOP-45 | Tabletop Exercise | Incident management | Done |
+| SOP-46 | Purple Team Exercise | Incident management | Done |
 | SOP-47 | Analyst Onboarding | People and knowledge | |
 | SOP-48 | Knowledge Base Maintenance | People and knowledge | |
 | SOP-49 | SOC Business Continuity (SIEM or tooling down) | People and knowledge | |
