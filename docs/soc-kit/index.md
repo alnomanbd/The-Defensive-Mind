@@ -82,6 +82,10 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-44 | Post-Incident Review | [Word (.docx)](../downloads/soc-kit/sop/SOP-44-post-incident-review.docx) |
 | SOP-45 | Tabletop Exercise | [Word (.docx)](../downloads/soc-kit/sop/SOP-45-tabletop-exercise.docx) |
 | SOP-46 | Purple Team Exercise | [Word (.docx)](../downloads/soc-kit/sop/SOP-46-purple-team-exercise.docx) |
+| SOP-47 | Analyst Onboarding | [Word (.docx)](../downloads/soc-kit/sop/SOP-47-analyst-onboarding.docx) |
+| SOP-48 | Knowledge Base Maintenance | [Word (.docx)](../downloads/soc-kit/sop/SOP-48-knowledge-base-maintenance.docx) |
+| SOP-49 | SOC Business Continuity | [Word (.docx)](../downloads/soc-kit/sop/SOP-49-soc-business-continuity.docx) |
+| SOP-50 | Quality Assurance and Case Review | [Word (.docx)](../downloads/soc-kit/sop/SOP-50-quality-assurance-and-case-review.docx) |
 | SOP-65 | DFIR Toolkit and Forensic Distributions | [Word (.docx)](../downloads/soc-kit/sop/SOP-65-dfir-toolkit-and-forensic-distributions.docx) |
 | SOP-66 | Windows Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-66-windows-host-compromise-investigation.docx) |
 | SOP-67 | Linux Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-67-linux-host-compromise-investigation.docx) |

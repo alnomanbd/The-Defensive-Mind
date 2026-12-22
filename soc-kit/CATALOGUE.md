@@ -75,10 +75,10 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-44 | Post-Incident Review | Incident management | Done |
 | SOP-45 | Tabletop Exercise | Incident management | Done |
 | SOP-46 | Purple Team Exercise | Incident management | Done |
-| SOP-47 | Analyst Onboarding | People and knowledge | |
-| SOP-48 | Knowledge Base Maintenance | People and knowledge | |
-| SOP-49 | SOC Business Continuity (SIEM or tooling down) | People and knowledge | |
-| SOP-50 | Quality Assurance and Case Review | People and knowledge | |
+| SOP-47 | Analyst Onboarding | People and knowledge | Done |
+| SOP-48 | Knowledge Base Maintenance | People and knowledge | Done |
+| SOP-49 | SOC Business Continuity (SIEM or tooling down) | People and knowledge | Done |
+| SOP-50 | Quality Assurance and Case Review | People and knowledge | Done |
 | SOP-51 | AI-Assisted Triage and Human Review | Modern and AI SOC | |
 | SOP-52 | Building and Running an AI Triage Agent (LLM, SOAR, MCP tools) | Modern and AI SOC | |
 | SOP-53 | Detection as Code Pipeline (Git, CI tests, deployment) | Modern and AI SOC | |

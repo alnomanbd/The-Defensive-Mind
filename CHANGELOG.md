@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.10.0], 2026-12-23
+
+- SOC Document Kit: people and knowledge SOPs added (SOP-47 to SOP-50): analyst onboarding, knowledge base maintenance, SOC business continuity, and quality assurance and case review (88 kit documents in total)
+
 ## [1.9.0], 2026-12-22
 
 - SOC Document Kit: incident management SOPs added (SOP-41 to SOP-46): log preservation and legal hold, major incident and war room, incident communication and stakeholder updates, post-incident review, tabletop exercise, and purple team exercise (84 kit documents in total)
