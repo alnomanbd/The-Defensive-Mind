@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.11.0], 2026-12-23
+
+- SOC Document Kit: modern and AI SOPs added (SOP-51 to SOP-55): AI-assisted triage and human review, building and running an AI triage agent, detection as code pipeline, risk-based alerting, and identity threat detection and response (93 kit documents in total)
+
 ## [1.10.0], 2026-12-23
 
 - SOC Document Kit: people and knowledge SOPs added (SOP-47 to SOP-50): analyst onboarding, knowledge base maintenance, SOC business continuity, and quality assurance and case review (88 kit documents in total)

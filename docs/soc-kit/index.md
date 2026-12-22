@@ -86,6 +86,11 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-48 | Knowledge Base Maintenance | [Word (.docx)](../downloads/soc-kit/sop/SOP-48-knowledge-base-maintenance.docx) |
 | SOP-49 | SOC Business Continuity | [Word (.docx)](../downloads/soc-kit/sop/SOP-49-soc-business-continuity.docx) |
 | SOP-50 | Quality Assurance and Case Review | [Word (.docx)](../downloads/soc-kit/sop/SOP-50-quality-assurance-and-case-review.docx) |
+| SOP-51 | AI-Assisted Triage and Human Review | [Word (.docx)](../downloads/soc-kit/sop/SOP-51-ai-assisted-triage-and-human-review.docx) |
+| SOP-52 | Building and Running an AI Triage Agent | [Word (.docx)](../downloads/soc-kit/sop/SOP-52-building-and-running-an-ai-triage-agent.docx) |
+| SOP-53 | Detection as Code Pipeline | [Word (.docx)](../downloads/soc-kit/sop/SOP-53-detection-as-code-pipeline.docx) |
+| SOP-54 | Risk-Based Alerting | [Word (.docx)](../downloads/soc-kit/sop/SOP-54-risk-based-alerting.docx) |
+| SOP-55 | Identity Threat Detection and Response | [Word (.docx)](../downloads/soc-kit/sop/SOP-55-identity-threat-detection-and-response.docx) |
 | SOP-65 | DFIR Toolkit and Forensic Distributions | [Word (.docx)](../downloads/soc-kit/sop/SOP-65-dfir-toolkit-and-forensic-distributions.docx) |
 | SOP-66 | Windows Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-66-windows-host-compromise-investigation.docx) |
 | SOP-67 | Linux Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-67-linux-host-compromise-investigation.docx) |

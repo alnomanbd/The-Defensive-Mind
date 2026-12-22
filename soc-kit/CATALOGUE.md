@@ -79,11 +79,11 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-48 | Knowledge Base Maintenance | People and knowledge | Done |
 | SOP-49 | SOC Business Continuity (SIEM or tooling down) | People and knowledge | Done |
 | SOP-50 | Quality Assurance and Case Review | People and knowledge | Done |
-| SOP-51 | AI-Assisted Triage and Human Review | Modern and AI SOC | |
-| SOP-52 | Building and Running an AI Triage Agent (LLM, SOAR, MCP tools) | Modern and AI SOC | |
-| SOP-53 | Detection as Code Pipeline (Git, CI tests, deployment) | Modern and AI SOC | |
-| SOP-54 | Risk-Based Alerting | Modern and AI SOC | |
-| SOP-55 | Identity Threat Detection and Response (ITDR) | Modern and AI SOC | |
+| SOP-51 | AI-Assisted Triage and Human Review | Modern and AI SOC | Done |
+| SOP-52 | Building and Running an AI Triage Agent (LLM, SOAR, MCP tools) | Modern and AI SOC | Done |
+| SOP-53 | Detection as Code Pipeline (Git, CI tests, deployment) | Modern and AI SOC | Done |
+| SOP-54 | Risk-Based Alerting | Modern and AI SOC | Done |
+| SOP-55 | Identity Threat Detection and Response (ITDR) | Modern and AI SOC | Done |
 | SOP-56 | Cloud Detection and Response (CDR) and CNAPP Alerts | Modern and AI SOC | |
 | SOP-57 | SaaS Security Monitoring (SSPM, OAuth apps) | Modern and AI SOC | |
 | SOP-58 | Deception, Honeytokens and Canaries | Modern and AI SOC | |
