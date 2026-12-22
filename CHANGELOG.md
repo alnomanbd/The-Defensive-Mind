@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [2.0.0], 2026-12-23
+
+- SOC Document Kit complete: all remaining playbooks added (PB-19 to PB-46) covering lateral movement, privilege escalation, credential dumping, C2 beaconing, DNS tunnelling, living off the land, log clearing, rogue admin, reconnaissance, lost device, USB, supply chain, secrets leak, API abuse, container and Kubernetes, AI and LLM abuse, SIM swap, wiper, rootkit and bootkit, rogue Wi-Fi, vendor breach, defacement, deepfake, OAuth consent phishing, SaaS compromise, AI agent compromise, honeytoken, and adversary-in-the-middle session hijacking. The entire kit (11 governance, 64 SOPs plus 3 DFIR investigation guides, 46 playbooks, 31 templates) is now built: 155 editable Word documents.
+
 ## [1.15.0], 2026-12-23
 
 - SOC Document Kit: more playbooks added (PB-06 MFA fatigue, PB-07 impossible travel, PB-10 web shell, PB-12 vulnerability exploitation and zero-day, PB-17 cloud storage exposure, PB-18 cryptomining) (127 kit documents in total)

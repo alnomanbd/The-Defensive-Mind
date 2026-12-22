@@ -150,6 +150,10 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-40 | Website Defacement | [Word (.docx)](../downloads/soc-kit/pb/PB-40-website-defacement.docx) |
 | PB-41 | Deepfake Voice or Video Fraud | [Word (.docx)](../downloads/soc-kit/pb/PB-41-deepfake-voice-or-video-fraud.docx) |
 | PB-42 | OAuth Consent Phishing and Token Theft | [Word (.docx)](../downloads/soc-kit/pb/PB-42-oauth-consent-phishing-and-token-theft.docx) |
+| PB-43 | SaaS Application Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-43-saas-application-compromise.docx) |
+| PB-44 | AI Agent or Automation Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-44-ai-agent-or-automation-compromise.docx) |
+| PB-45 | Honeytoken or Canary Triggered | [Word (.docx)](../downloads/soc-kit/pb/PB-45-honeytoken-or-canary-triggered.docx) |
+| PB-46 | Session Hijacking and Adversary-in-the-Middle Phishing | [Word (.docx)](../downloads/soc-kit/pb/PB-46-session-hijacking-and-adversary-in-the-middle-phishing.docx) |
 
 ## Forms, Reports and Records
 

@@ -140,10 +140,10 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-40 | Website Defacement | Done |
 | PB-41 | Deepfake Voice or Video Fraud | Done |
 | PB-42 | OAuth Consent Phishing and Token Theft | Done |
-| PB-43 | SaaS Application Compromise | |
-| PB-44 | AI Agent or Automation Compromise | |
-| PB-45 | Honeytoken or Canary Triggered | |
-| PB-46 | Session Hijacking and Adversary-in-the-Middle Phishing | |
+| PB-43 | SaaS Application Compromise | Done |
+| PB-44 | AI Agent or Automation Compromise | Done |
+| PB-45 | Honeytoken or Canary Triggered | Done |
+| PB-46 | Session Hijacking and Adversary-in-the-Middle Phishing | Done |
 
 ## TPL: Forms, Reports and Records (what the SOC fills in)
 
