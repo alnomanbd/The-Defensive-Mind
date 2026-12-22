@@ -52,10 +52,10 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-24 | Email Search and Purge | Email and identity | Done |
 | SOP-25 | Account Disable and Session Revocation | Email and identity | Done |
 | SOP-26 | Privileged Access Monitoring | Email and identity | Done |
-| SOP-27 | Firewall, WAF and Proxy Block Requests | Network and cloud | |
-| SOP-28 | Network IDS Alert Handling (Suricata, Zeek) | Network and cloud | |
-| SOP-29 | Cloud Security Alert Handling | Network and cloud | |
-| SOP-30 | Critical Vulnerability and Zero-Day Response | Network and cloud | |
+| SOP-27 | Firewall, WAF and Proxy Block Requests | Network and cloud | Done |
+| SOP-28 | Network IDS Alert Handling (Suricata, Zeek) | Network and cloud | Done |
+| SOP-29 | Cloud Security Alert Handling | Network and cloud | Done |
+| SOP-30 | Critical Vulnerability and Zero-Day Response | Network and cloud | Done |
 | SOP-31 | Threat Intelligence Feed Management | Threat intelligence | |
 | SOP-32 | IOC Lifecycle (add, sweep, expire) | Threat intelligence | |
 | SOP-33 | Threat Advisory and Flash Reports | Threat intelligence | |

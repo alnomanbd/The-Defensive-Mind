@@ -62,6 +62,10 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-24 | Email Search and Purge | [Word (.docx)](../downloads/soc-kit/sop/SOP-24-email-search-and-purge.docx) |
 | SOP-25 | Account Disable and Session Revocation | [Word (.docx)](../downloads/soc-kit/sop/SOP-25-account-disable-and-session-revocation.docx) |
 | SOP-26 | Privileged Access Monitoring | [Word (.docx)](../downloads/soc-kit/sop/SOP-26-privileged-access-monitoring.docx) |
+| SOP-27 | Firewall, WAF and Proxy Block Requests | [Word (.docx)](../downloads/soc-kit/sop/SOP-27-firewall-waf-and-proxy-block-requests.docx) |
+| SOP-28 | Network IDS Alert Handling | [Word (.docx)](../downloads/soc-kit/sop/SOP-28-network-ids-alert-handling.docx) |
+| SOP-29 | Cloud Security Alert Handling | [Word (.docx)](../downloads/soc-kit/sop/SOP-29-cloud-security-alert-handling.docx) |
+| SOP-30 | Critical Vulnerability and Zero-Day Response | [Word (.docx)](../downloads/soc-kit/sop/SOP-30-critical-vulnerability-and-zero-day-response.docx) |
 
 ## Incident Response Playbooks
 

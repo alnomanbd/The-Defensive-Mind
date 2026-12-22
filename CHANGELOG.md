@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.5.0], 2026-12-22
+
+- SOC Document Kit: network and cloud SOPs added (SOP-27 to SOP-30): firewall/WAF/proxy block requests, network IDS alert handling, cloud security alert handling, and critical vulnerability and zero-day response (64 kit documents in total)
+
 ## [1.4.0], 2026-11-12
 
 - SOC Document Kit: email and identity SOPs added (SOP-23 to SOP-26): reported phishing mailbox handling, email search and purge, account disable and session revocation, and privileged access monitoring (60 kit documents in total)
