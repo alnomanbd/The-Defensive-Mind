@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.15.0], 2026-12-23
+
+- SOC Document Kit: more playbooks added (PB-06 MFA fatigue, PB-07 impossible travel, PB-10 web shell, PB-12 vulnerability exploitation and zero-day, PB-17 cloud storage exposure, PB-18 cryptomining) (127 kit documents in total)
+
 ## [1.14.0], 2026-12-23
 
 - SOC Document Kit: detection, change and exercise templates added (TPL-19 to TPL-30): IOC submission, vulnerability advisory, detection rule request and documentation, tuning and exception request, risk acceptance, change request, log source onboarding request, SOC tool access request, on-call log, tabletop exercise pack, and purple team test report. All 31 templates (TPL-01 to TPL-31) are now complete (121 kit documents in total)

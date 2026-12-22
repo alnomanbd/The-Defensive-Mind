@@ -113,13 +113,19 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-03 | Account Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-03-account-compromise.docx) |
 | PB-04 | Brute Force and Password Spraying | [Word (.docx)](../downloads/soc-kit/pb/PB-04-brute-force.docx) |
 | PB-05 | Credential Leak / Dark Web Exposure | [Word (.docx)](../downloads/soc-kit/pb/PB-05-credential-leak-dark-web.docx) |
+| PB-06 | MFA Fatigue and MFA Bypass | [Word (.docx)](../downloads/soc-kit/pb/PB-06-mfa-fatigue-and-mfa-bypass.docx) |
+| PB-07 | Impossible Travel and Suspicious Sign-in | [Word (.docx)](../downloads/soc-kit/pb/PB-07-impossible-travel-and-suspicious-sign-in.docx) |
 | PB-08 | Malware and Infostealer | [Word (.docx)](../downloads/soc-kit/pb/PB-08-malware-infostealer.docx) |
 | PB-09 | Ransomware | [Word (.docx)](../downloads/soc-kit/pb/PB-09-ransomware.docx) |
+| PB-10 | Web Shell | [Word (.docx)](../downloads/soc-kit/pb/PB-10-web-shell.docx) |
 | PB-11 | Web Application Attack | [Word (.docx)](../downloads/soc-kit/pb/PB-11-web-application-attack.docx) |
+| PB-12 | Vulnerability Exploitation and Zero-Day | [Word (.docx)](../downloads/soc-kit/pb/PB-12-vulnerability-exploitation-and-zero-day.docx) |
 | PB-13 | Data Exfiltration | [Word (.docx)](../downloads/soc-kit/pb/PB-13-data-exfiltration.docx) |
 | PB-14 | Insider Threat | [Word (.docx)](../downloads/soc-kit/pb/PB-14-insider-threat.docx) |
 | PB-15 | DDoS | [Word (.docx)](../downloads/soc-kit/pb/PB-15-ddos.docx) |
 | PB-16 | Cloud Account Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-16-cloud-account-compromise.docx) |
+| PB-17 | Cloud Storage Exposure | [Word (.docx)](../downloads/soc-kit/pb/PB-17-cloud-storage-exposure.docx) |
+| PB-18 | Cryptomining and Cryptojacking | [Word (.docx)](../downloads/soc-kit/pb/PB-18-cryptomining-and-cryptojacking.docx) |
 
 ## Forms, Reports and Records
 
