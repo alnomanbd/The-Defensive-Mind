@@ -126,6 +126,12 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-16 | Cloud Account Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-16-cloud-account-compromise.docx) |
 | PB-17 | Cloud Storage Exposure | [Word (.docx)](../downloads/soc-kit/pb/PB-17-cloud-storage-exposure.docx) |
 | PB-18 | Cryptomining and Cryptojacking | [Word (.docx)](../downloads/soc-kit/pb/PB-18-cryptomining-and-cryptojacking.docx) |
+| PB-19 | Lateral Movement | [Word (.docx)](../downloads/soc-kit/pb/PB-19-lateral-movement.docx) |
+| PB-20 | Privilege Escalation | [Word (.docx)](../downloads/soc-kit/pb/PB-20-privilege-escalation.docx) |
+| PB-21 | Credential Dumping | [Word (.docx)](../downloads/soc-kit/pb/PB-21-credential-dumping.docx) |
+| PB-22 | Command and Control Beaconing | [Word (.docx)](../downloads/soc-kit/pb/PB-22-command-and-control-beaconing.docx) |
+| PB-23 | DNS Tunnelling | [Word (.docx)](../downloads/soc-kit/pb/PB-23-dns-tunnelling.docx) |
+| PB-24 | Living off the Land and Suspicious Scripts | [Word (.docx)](../downloads/soc-kit/pb/PB-24-living-off-the-land-and-suspicious-scripts.docx) |
 
 ## Forms, Reports and Records
 

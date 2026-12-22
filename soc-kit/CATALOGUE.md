@@ -116,12 +116,12 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-16 | Cloud Account Compromise | Done |
 | PB-17 | Cloud Storage Exposure | Done |
 | PB-18 | Cryptomining and Cryptojacking | Done |
-| PB-19 | Lateral Movement | |
-| PB-20 | Privilege Escalation | |
-| PB-21 | Credential Dumping | |
-| PB-22 | Command and Control (C2) Beaconing | |
-| PB-23 | DNS Tunnelling | |
-| PB-24 | Living off the Land and Suspicious Scripts | |
+| PB-19 | Lateral Movement | Done |
+| PB-20 | Privilege Escalation | Done |
+| PB-21 | Credential Dumping | Done |
+| PB-22 | Command and Control (C2) Beaconing | Done |
+| PB-23 | DNS Tunnelling | Done |
+| PB-24 | Living off the Land and Suspicious Scripts | Done |
 | PB-25 | Log Clearing and Defence Evasion | |
 | PB-26 | Rogue Admin and Unauthorised Account | |
 | PB-27 | Unauthorised Scanning and Reconnaissance | |
