@@ -66,6 +66,11 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-28 | Network IDS Alert Handling | [Word (.docx)](../downloads/soc-kit/sop/SOP-28-network-ids-alert-handling.docx) |
 | SOP-29 | Cloud Security Alert Handling | [Word (.docx)](../downloads/soc-kit/sop/SOP-29-cloud-security-alert-handling.docx) |
 | SOP-30 | Critical Vulnerability and Zero-Day Response | [Word (.docx)](../downloads/soc-kit/sop/SOP-30-critical-vulnerability-and-zero-day-response.docx) |
+| SOP-31 | Threat Intelligence Feed Management | [Word (.docx)](../downloads/soc-kit/sop/SOP-31-threat-intelligence-feed-management.docx) |
+| SOP-32 | IOC Lifecycle | [Word (.docx)](../downloads/soc-kit/sop/SOP-32-ioc-lifecycle.docx) |
+| SOP-33 | Threat Advisory and Flash Reports | [Word (.docx)](../downloads/soc-kit/sop/SOP-33-threat-advisory-and-flash-reports.docx) |
+| SOP-34 | Dark Web and Brand Monitoring | [Word (.docx)](../downloads/soc-kit/sop/SOP-34-dark-web-and-brand-monitoring.docx) |
+| SOP-35 | Threat Hunt Execution | [Word (.docx)](../downloads/soc-kit/sop/SOP-35-threat-hunt-execution.docx) |
 
 ## Incident Response Playbooks
 

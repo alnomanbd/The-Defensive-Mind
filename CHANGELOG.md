@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.6.0], 2026-12-22
+
+- SOC Document Kit: threat intelligence and hunting SOPs added (SOP-31 to SOP-35): TI feed management, IOC lifecycle, threat advisory and flash reports, dark web and brand monitoring, and threat hunt execution (69 kit documents in total)
+
 ## [1.5.0], 2026-12-22
 
 - SOC Document Kit: network and cloud SOPs added (SOP-27 to SOP-30): firewall/WAF/proxy block requests, network IDS alert handling, cloud security alert handling, and critical vulnerability and zero-day response (64 kit documents in total)

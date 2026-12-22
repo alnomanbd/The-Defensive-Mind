@@ -56,11 +56,11 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-28 | Network IDS Alert Handling (Suricata, Zeek) | Network and cloud | Done |
 | SOP-29 | Cloud Security Alert Handling | Network and cloud | Done |
 | SOP-30 | Critical Vulnerability and Zero-Day Response | Network and cloud | Done |
-| SOP-31 | Threat Intelligence Feed Management | Threat intelligence | |
-| SOP-32 | IOC Lifecycle (add, sweep, expire) | Threat intelligence | |
-| SOP-33 | Threat Advisory and Flash Reports | Threat intelligence | |
-| SOP-34 | Dark Web and Brand Monitoring | Threat intelligence | |
-| SOP-35 | Threat Hunt Execution | Threat hunting | |
+| SOP-31 | Threat Intelligence Feed Management | Threat intelligence | Done |
+| SOP-32 | IOC Lifecycle (add, sweep, expire) | Threat intelligence | Done |
+| SOP-33 | Threat Advisory and Flash Reports | Threat intelligence | Done |
+| SOP-34 | Dark Web and Brand Monitoring | Threat intelligence | Done |
+| SOP-35 | Threat Hunt Execution | Threat hunting | Done |
 | SOP-36 | Evidence Collection and Chain of Custody | DFIR | |
 | SOP-37 | Live Response and Triage Collection | DFIR | |
 | SOP-38 | Memory Acquisition | DFIR | |
