@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.8.0], 2026-12-22
+
+- SOC Document Kit: in-depth DFIR investigation guides added: DFIR Toolkit and Forensic Distributions (SOP-65, covering SIFT, REMnux, Tsurugi, CSI Linux, CAINE, Kali and the full tool set), Windows Host Compromise Investigation (SOP-66), Linux Host Compromise Investigation (SOP-67), and the DFIR Investigation Report template (TPL-31). These cover artefacts, tools, techniques, what to find, and what to report (78 kit documents in total)
+
 ## [1.7.0], 2026-12-22
 
 - SOC Document Kit: DFIR SOPs added (SOP-36 to SOP-40): evidence collection and chain of custody, live response and triage collection, memory acquisition, disk imaging, and malware sample handling and sandbox analysis (74 kit documents in total)

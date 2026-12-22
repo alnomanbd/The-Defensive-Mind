@@ -67,6 +67,9 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-39 | Disk Imaging | DFIR | Done |
 | SOP-40 | Malware Sample Handling and Sandbox Analysis | DFIR | Done |
 | SOP-41 | Log Preservation and Legal Hold | DFIR | |
+| SOP-65 | DFIR Toolkit and Forensic Distributions | DFIR | Done |
+| SOP-66 | Windows Host Compromise Investigation | DFIR | Done |
+| SOP-67 | Linux Host Compromise Investigation | DFIR | Done |
 | SOP-42 | Major Incident and War Room | Incident management | |
 | SOP-43 | Incident Communication and Stakeholder Updates | Incident management | |
 | SOP-44 | Post-Incident Review | Incident management | |
@@ -176,6 +179,7 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | TPL-28 | On-Call Log | Per on-call week | |
 | TPL-29 | Tabletop Exercise Pack | Per exercise | |
 | TPL-30 | Purple Team Test Report | Per exercise | |
+| TPL-31 | DFIR Investigation Report | Per investigation | Done |
 
 ## SOC Training (separate module)
 

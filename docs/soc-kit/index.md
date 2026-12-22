@@ -76,6 +76,9 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-38 | Memory Acquisition | [Word (.docx)](../downloads/soc-kit/sop/SOP-38-memory-acquisition.docx) |
 | SOP-39 | Disk Imaging | [Word (.docx)](../downloads/soc-kit/sop/SOP-39-disk-imaging.docx) |
 | SOP-40 | Malware Sample Handling and Sandbox Analysis | [Word (.docx)](../downloads/soc-kit/sop/SOP-40-malware-sample-handling-and-sandbox-analysis.docx) |
+| SOP-65 | DFIR Toolkit and Forensic Distributions | [Word (.docx)](../downloads/soc-kit/sop/SOP-65-dfir-toolkit-and-forensic-distributions.docx) |
+| SOP-66 | Windows Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-66-windows-host-compromise-investigation.docx) |
+| SOP-67 | Linux Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-67-linux-host-compromise-investigation.docx) |
 
 ## Incident Response Playbooks
 
@@ -109,6 +112,7 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | TPL-09 | Incident Timeline and Decision Log | [Word (.docx)](../downloads/soc-kit/tpl/TPL-09-incident-timeline-and-decision-log.docx) |
 | TPL-10 | Post-Incident Review | [Word (.docx)](../downloads/soc-kit/tpl/TPL-10-post-incident-review.docx) |
 | TPL-11 | Situation Report (sitrep) for Stakeholders | [Word (.docx)](../downloads/soc-kit/tpl/TPL-11-situation-report.docx) |
+| TPL-31 | DFIR Investigation Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-31-dfir-investigation-report.docx) |
 
 ## Related pages
 
