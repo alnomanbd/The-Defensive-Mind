@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [1.14.0], 2026-12-23
+
+- SOC Document Kit: detection, change and exercise templates added (TPL-19 to TPL-30): IOC submission, vulnerability advisory, detection rule request and documentation, tuning and exception request, risk acceptance, change request, log source onboarding request, SOC tool access request, on-call log, tabletop exercise pack, and purple team test report. All 31 templates (TPL-01 to TPL-31) are now complete (121 kit documents in total)
+
 ## [1.13.0], 2026-12-23
 
 - SOC Document Kit: DFIR and threat-intel templates added (TPL-12 to TPL-18): evidence chain of custody, forensic acquisition record, malware analysis report, threat hunt record, hunt hypothesis request, threat intelligence flash advisory, and threat landscape report (109 kit documents in total)

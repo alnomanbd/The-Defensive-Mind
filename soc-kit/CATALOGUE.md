@@ -167,18 +167,18 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | TPL-16 | Hunt Hypothesis Request | As needed | Done |
 | TPL-17 | Threat Intelligence Flash Advisory | As needed | Done |
 | TPL-18 | Threat Landscape Report | Quarterly | Done |
-| TPL-19 | IOC Submission | As needed | |
-| TPL-20 | Vulnerability Advisory | As needed | |
-| TPL-21 | Detection Rule Request | As needed | |
-| TPL-22 | Detection Rule Documentation | Per rule | |
-| TPL-23 | Tuning and Exception Request | As needed | |
-| TPL-24 | Risk Acceptance | As needed | |
-| TPL-25 | Change Request | Per change | |
-| TPL-26 | Log Source Onboarding Request | Per source | |
-| TPL-27 | SOC Tool Access Request | Per request | |
-| TPL-28 | On-Call Log | Per on-call week | |
-| TPL-29 | Tabletop Exercise Pack | Per exercise | |
-| TPL-30 | Purple Team Test Report | Per exercise | |
+| TPL-19 | IOC Submission | As needed | Done |
+| TPL-20 | Vulnerability Advisory | As needed | Done |
+| TPL-21 | Detection Rule Request | As needed | Done |
+| TPL-22 | Detection Rule Documentation | Per rule | Done |
+| TPL-23 | Tuning and Exception Request | As needed | Done |
+| TPL-24 | Risk Acceptance | As needed | Done |
+| TPL-25 | Change Request | Per change | Done |
+| TPL-26 | Log Source Onboarding Request | Per source | Done |
+| TPL-27 | SOC Tool Access Request | Per request | Done |
+| TPL-28 | On-Call Log | Per on-call week | Done |
+| TPL-29 | Tabletop Exercise Pack | Per exercise | Done |
+| TPL-30 | Purple Team Test Report | Per exercise | Done |
 | TPL-31 | DFIR Investigation Report | Per investigation | Done |
 
 ## SOC Training (separate module)

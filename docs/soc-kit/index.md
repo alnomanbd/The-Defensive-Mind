@@ -143,6 +143,18 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | TPL-16 | Hunt Hypothesis Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-16-hunt-hypothesis-request.docx) |
 | TPL-17 | Threat Intelligence Flash Advisory | [Word (.docx)](../downloads/soc-kit/tpl/TPL-17-threat-intelligence-flash-advisory.docx) |
 | TPL-18 | Threat Landscape Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-18-threat-landscape-report.docx) |
+| TPL-19 | IOC Submission | [Word (.docx)](../downloads/soc-kit/tpl/TPL-19-ioc-submission.docx) |
+| TPL-20 | Vulnerability Advisory | [Word (.docx)](../downloads/soc-kit/tpl/TPL-20-vulnerability-advisory.docx) |
+| TPL-21 | Detection Rule Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-21-detection-rule-request.docx) |
+| TPL-22 | Detection Rule Documentation | [Word (.docx)](../downloads/soc-kit/tpl/TPL-22-detection-rule-documentation.docx) |
+| TPL-23 | Tuning and Exception Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-23-tuning-and-exception-request.docx) |
+| TPL-24 | Risk Acceptance | [Word (.docx)](../downloads/soc-kit/tpl/TPL-24-risk-acceptance.docx) |
+| TPL-25 | Change Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-25-change-request.docx) |
+| TPL-26 | Log Source Onboarding Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-26-log-source-onboarding-request.docx) |
+| TPL-27 | SOC Tool Access Request | [Word (.docx)](../downloads/soc-kit/tpl/TPL-27-soc-tool-access-request.docx) |
+| TPL-28 | On-Call Log | [Word (.docx)](../downloads/soc-kit/tpl/TPL-28-on-call-log.docx) |
+| TPL-29 | Tabletop Exercise Pack | [Word (.docx)](../downloads/soc-kit/tpl/TPL-29-tabletop-exercise-pack.docx) |
+| TPL-30 | Purple Team Test Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-30-purple-team-test-report.docx) |
 | TPL-31 | DFIR Investigation Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-31-dfir-investigation-report.docx) |
 
 ## Related pages
