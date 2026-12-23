@@ -93,6 +93,10 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | SOP-62 | Monitoring AI and LLM Applications | Modern and AI SOC | Done |
 | SOP-63 | OT and IoT Security Monitoring | Modern and AI SOC | Done |
 | SOP-64 | Working with an MDR or Co-Managed SOC Provider | Modern and AI SOC | Done |
+| SOP-68 | Rapid Exposure and Emergency Patch Management | Modern and AI SOC | Done |
+| SOP-69 | Behavioural and Velocity-Based Detection for Automated Attacks | Modern and AI SOC | Done |
+| SOP-70 | Defending Your Own AI Agents and MCP Tools | Modern and AI SOC | Done |
+| SOP-71 | Machine-Speed SOAR Auto-Containment | Modern and AI SOC | Done |
 
 ## PB: Incident Response Playbooks (what to do when a specific attack happens)
 
@@ -144,6 +148,7 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | PB-44 | AI Agent or Automation Compromise | Done |
 | PB-45 | Honeytoken or Canary Triggered | Done |
 | PB-46 | Session Hijacking and Adversary-in-the-Middle Phishing | Done |
+| PB-47 | Autonomous and Agentic Attack Detected | Done |
 
 ## TPL: Forms, Reports and Records (what the SOC fills in)
 
@@ -180,6 +185,7 @@ Status: **Done** = published, **Next** = in the current batch, blank = planned.
 | TPL-29 | Tabletop Exercise Pack | Per exercise | Done |
 | TPL-30 | Purple Team Test Report | Per exercise | Done |
 | TPL-31 | DFIR Investigation Report | Per investigation | Done |
+| TPL-32 | Agentic Offensive Framework Threat Profile | Reference, quarterly | Done |
 
 ## SOC Training (separate module)
 

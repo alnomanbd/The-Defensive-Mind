@@ -103,6 +103,10 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | SOP-65 | DFIR Toolkit and Forensic Distributions | [Word (.docx)](../downloads/soc-kit/sop/SOP-65-dfir-toolkit-and-forensic-distributions.docx) |
 | SOP-66 | Windows Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-66-windows-host-compromise-investigation.docx) |
 | SOP-67 | Linux Host Compromise Investigation | [Word (.docx)](../downloads/soc-kit/sop/SOP-67-linux-host-compromise-investigation.docx) |
+| SOP-68 | Rapid Exposure and Emergency Patch Management | [Word (.docx)](../downloads/soc-kit/sop/SOP-68-rapid-exposure-and-emergency-patch-management.docx) |
+| SOP-69 | Behavioural and Velocity-Based Detection for Automated Attacks | [Word (.docx)](../downloads/soc-kit/sop/SOP-69-behavioural-and-velocity-detection-for-automated-attacks.docx) |
+| SOP-70 | Defending Your Own AI Agents and MCP Tools | [Word (.docx)](../downloads/soc-kit/sop/SOP-70-defending-your-own-ai-agents-and-mcp-tools.docx) |
+| SOP-71 | Machine-Speed SOAR Auto-Containment | [Word (.docx)](../downloads/soc-kit/sop/SOP-71-machine-speed-soar-auto-containment.docx) |
 
 ## Incident Response Playbooks
 
@@ -154,6 +158,7 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | PB-44 | AI Agent or Automation Compromise | [Word (.docx)](../downloads/soc-kit/pb/PB-44-ai-agent-or-automation-compromise.docx) |
 | PB-45 | Honeytoken or Canary Triggered | [Word (.docx)](../downloads/soc-kit/pb/PB-45-honeytoken-or-canary-triggered.docx) |
 | PB-46 | Session Hijacking and Adversary-in-the-Middle Phishing | [Word (.docx)](../downloads/soc-kit/pb/PB-46-session-hijacking-and-adversary-in-the-middle-phishing.docx) |
+| PB-47 | Autonomous and Agentic Attack Detected | [Word (.docx)](../downloads/soc-kit/pb/PB-47-autonomous-and-agentic-attack.docx) |
 
 ## Forms, Reports and Records
 
@@ -190,6 +195,7 @@ The full list of planned documents is in the [catalogue](https://github.com/alno
 | TPL-29 | Tabletop Exercise Pack | [Word (.docx)](../downloads/soc-kit/tpl/TPL-29-tabletop-exercise-pack.docx) |
 | TPL-30 | Purple Team Test Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-30-purple-team-test-report.docx) |
 | TPL-31 | DFIR Investigation Report | [Word (.docx)](../downloads/soc-kit/tpl/TPL-31-dfir-investigation-report.docx) |
+| TPL-32 | Agentic Offensive Framework Threat Profile | [Word (.docx)](../downloads/soc-kit/tpl/TPL-32-agentic-offensive-framework-threat-profile.docx) |
 
 ## Related pages
 

@@ -2,6 +2,10 @@
 
 All notable changes to The Defensive Mind. Newest first.
 
+## [2.1.0], 2026-12-23
+
+- AI-driven and agentic attack defence pack added to the SOC Document Kit (6 documents): PB-47 Autonomous and Agentic Attack Detected; SOP-68 Rapid Exposure and Emergency Patch Management; SOP-69 Behavioural and Velocity-Based Detection for Automated Attacks; SOP-70 Defending Your Own AI Agents and MCP Tools; SOP-71 Machine-Speed SOAR Auto-Containment; and TPL-32 Agentic Offensive Framework Threat Profile. Covers defending against the ARTEX, HexStrike, Villager and XBOW class of AI-driven offensive frameworks: behavioural detection over indicators, shrinking the exposure window, pairing source blocking with credential revocation, machine-speed auto-containment, and hardening the organisation's own AI agents. The kit now holds 161 editable Word documents.
+
 ## [2.0.0], 2026-12-23
 
 - SOC Document Kit complete: all remaining playbooks added (PB-19 to PB-46) covering lateral movement, privilege escalation, credential dumping, C2 beaconing, DNS tunnelling, living off the land, log clearing, rogue admin, reconnaissance, lost device, USB, supply chain, secrets leak, API abuse, container and Kubernetes, AI and LLM abuse, SIM swap, wiper, rootkit and bootkit, rogue Wi-Fi, vendor breach, defacement, deepfake, OAuth consent phishing, SaaS compromise, AI agent compromise, honeytoken, and adversary-in-the-middle session hijacking. The entire kit (11 governance, 64 SOPs plus 3 DFIR investigation guides, 46 playbooks, 31 templates) is now built: 155 editable Word documents.
